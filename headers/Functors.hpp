@@ -1,5 +1,5 @@
-#ifndef SUDOKU_HPP
-#define SUDOKU_HPP
+#ifndef __FUNCTORS_HPP__
+#define __FUNCTORS_HPP__
 
 #include <iterator>
 #include <utility>
@@ -430,9 +430,6 @@ bool prev_permutation(BidirectionalIterator first, BidirectionalIterator last,
 
 }  ////end
 
-
-
 #include "../templates/Functors.cpp"
-#endif /// SUDOKU_HPP
 
-
+#endif /// __FUNCTORS_HPP__
